@@ -4,3 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+anyhow = "1.0.105"
+read-fonts = "0.47.0"
+write-fonts = "0.56.0"
